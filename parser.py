@@ -1,5 +1,6 @@
 """
-NAME: 
+NAME: Rachel Naomi Quedding
+CWID: 20032203
 PLEDGE: I pledge my honor that I have abided by the Stevens Honor System.
 
 parser.py | reads, validates, and translates phi operator inputs into python expressions
