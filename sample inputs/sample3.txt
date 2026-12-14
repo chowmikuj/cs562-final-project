@@ -1,0 +1,11 @@
+SELECT ATTRIBUTE(S):
+prod, 1_sum_quant, 2_sum_quant, 3_sum_quant
+NUMBER OF GROUPING VARIABLES(n):
+3
+GROUPING ATTRIBUTES(V):
+prod
+F-VECT([F]):
+1_sum_quant, 2_sum_quant, 3_sum_quant
+SELECT CONDITION-VECT([σ]):
+1.year = 2016 and 1.month = 1, 2.year = 2016 and 2.month = 2, 3.year = 2016 and 3.month = 3
+HAVING_CONDITION(G):
