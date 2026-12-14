@@ -1,0 +1,7 @@
+select prod, sum(x.quant), sum(y.quant), sum(z.quant)
+from sales
+where year = 2016 and month <= 3
+group by prod : x, y, z
+such that x.month = 1,
+          y.month = 2,
+          z.month = 3

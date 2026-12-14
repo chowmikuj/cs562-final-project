@@ -1,0 +1,5 @@
+select prod, sum(x.quant), sum(y.quant)
+from sales
+group by prod : x, y
+such that x.month = 1  and x.state = 'NY',
+          y.month = 12 and y.state = 'NY'

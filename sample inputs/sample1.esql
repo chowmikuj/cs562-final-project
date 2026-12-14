@@ -1,0 +1,6 @@
+SELECT prod, sum(x.quant), sum(y.quant), sum(z.quant)
+FROM sales
+GROUP BY prod : x, y, z
+SUCH THAT x.month = 1,
+          y.month = 2,
+          z.month = 3

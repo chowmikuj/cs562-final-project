@@ -1,9 +1,9 @@
 SELECT ATTRIBUTE(S):
-prod, 1_sum_quant, 2_sum_quant, 3_sum_quant
+cust, prod, month, 1_sum_quant, 2_sum_quant, 3_sum_quant
 NUMBER OF GROUPING VARIABLES(n):
 3
 GROUPING ATTRIBUTES(V):
-prod
+cust, prod, month
 F-VECT([F]):
 1_sum_quant, 2_sum_quant, 3_sum_quant
 SELECT CONDITION-VECT([σ]):

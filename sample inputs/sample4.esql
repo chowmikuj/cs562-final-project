@@ -1,0 +1,5 @@
+select prod, sum(x.quant)
+from sales
+group by prod : x
+such that x.month = 1 and x.day = 24
+having count(x.quant) > 0
